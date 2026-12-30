@@ -27,6 +27,7 @@ jobs:
           role-to-assume: arn:aws:iam::757603959632:role/OIDCDemoDeployRole
           aws-region: us-east-1
           role-session-name: GitHubActions-OIDC-Test
+          role-duration-seconds: 900
 
       - name: Verify AWS Identity
         run: aws sts get-caller-identity
