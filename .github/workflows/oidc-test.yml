@@ -13,7 +13,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v6.3.3
         with:
           role-to-assume: arn:aws:iam::757603959632:role/OIDCDemoDeployRole
-          aws-region: ap-northeast-2
+          aws-region: us-east-1
           role-session-name: GitHubActions-OIDC-Test
 
       - name: Verify AWS Identity
